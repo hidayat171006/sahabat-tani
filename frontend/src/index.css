@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* UI polish */
+body {
+  background: #f1f5f9; /* slate-100 */
+}
+
+::selection {
+  background: rgba(16, 185, 129, 0.25);
+}
+
